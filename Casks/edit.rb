@@ -1,7 +1,7 @@
 # Updated automatically by the release workflow of https://github.com/lukasz-stec/edit
 cask "edit" do
-  version "0.1.28"
-  sha256 "6a5961940965dd215bc2d3a37898c639f886d731d6c081b8fc155462301f8b81"
+  version "0.1.29"
+  sha256 "c42406da693e142827b78a1b17d74f236c7650ce67b0e89ebe7d6e8a56482d82"
 
   url "https://github.com/lukasz-stec/edit/releases/download/v#{version}/edit-macos-universal.zip"
   name "Edit"
